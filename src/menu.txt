@@ -1,0 +1,197 @@
+@Brunch|Sandwiches & Toasts|8
+Avocado Toast|2700|Creamy guacamole on sourdough bread, topped with pickled red onions, beetroot chutney and hollandaise sauce.
+Bacon Toast|2900|Sourdough toast with creamy egg spread, crispy bacon, grilled tomato, cheese, basil sauce and cheese sauce.
+Wood Apple French Toast|2700|Golden brioche French toast with tangy wood apple sauce and whipped kiwi mascarpone.
+Kithul Mascarpone Royal Toast|2800|Silky kithul mascarpone, caramelised tropical fruits and a dual pistachio-Nutella sauce.
+Bacon Benedict Waffle|2650|Savory herbed waffle with guacamole, crispy bacon, feta crumble and a poached egg, finished with Cajun chipotle hollandaise.
+Devil Chicken Waffle|2450|Savory herbed waffle with crispy devil chicken, spicy honey sauce and Parmesan.
+Hummus Bowl|2400|Homemade hummus, roasted tomatoes, two poached eggs, pickled red onion and confit garlic, served with Arabic bread.
+Classic Eggs Benedict|2300|Crispy bacon and poached eggs with hollandaise sauce, served on a toasted English muffin.
+@Brunch|Breakfast|8
+English Breakfast|2650|Two fried eggs, grilled Bockwurst, crispy bacon, baked beans, hash browns, grilled tomato, pineapple, toast and jam.
+European Brunch Shakshuka|2600|Smoky peppers, crunchy pumpkin and sunflower seeds, fresh tomatoes, runny eggs and crumbled feta cheese.
+European Bistro-Style Turkish Eggs|2550|Creamy mint-whipped feta, runny eggs, grilled Bockwurst, chilli brown butter and crispy sage.
+@Brunch|Kid’s Meal|8
+Chicken Nuggets|1600|Golden-breaded chicken bites served with crispy French fries and ketchup.
+Cheesy Tomato Pasta|1850|Mini shell pasta topped with melted mozzarella and fresh basil.
+Cheesy Tomato Fried Rice|1800|Cheesy fried rice with tomato, sweet corn, green peas and carrots, topped with melted mozzarella and fresh parsley.
+Mini Chicken Burger|1600|Crispy chicken patty topped with melted cheese, lettuce and tomato, served in a soft bun with mayonnaise and French fries.
+@Brunch|Extras|8
+Chips|400
+Cheese|300
+Egg|300
+Chicken|400
+Bacon|700
+Granola|400
+Avocado|200
+Curd|300
+Greek Yogurt|400
+@Brunch|Waffle|9
+Chocolate Dream|2300|Belgian waffle with chocolate hummus, fried pistachio kataifi and pistachio sauce, finished with silky milk chocolate sauce.
+Salted Caramel Bacon|2950|Belgian waffle with salted caramel sauce, crispy candied bacon and creamy vanilla ice cream.
+Fruit Blast|2600|Golden Belgian waffle with eight fresh fruits, homemade mascarpone cream, blueberry compote and strawberry sauce.
+@Brunch|Pancake|9
+Banana Chocolate Pancake|2200|Three fluffy pancakes with creamy vanilla ice cream, fresh banana slices, strawberry drizzle, maple syrup and chocolate sauce.
+Green Garden Pancake|2250|Green coconut and spinach pancakes with citrus ricotta, berry compote, white chocolate drizzle, crunchy granola and toasted coconut.
+Red Velvet Dream Pancake|2400|Three red velvet pancakes with smooth cream cheese icing, topped with a vanilla ice cream-filled waffle cone and white chocolate sauce.
+@Brunch|Smoothie Bowls|9
+Mocha Caramel Crunch Bowl|2200|Cold brew, banana, avocado and Greek yogurt, topped with granola, fresh fruits, salted caramel and chocolate drizzle.
+Golden Kithul Mango Bowl|2250|Frozen mango, pineapple, turmeric, fresh orange and coconut cream.
+Vegan Cocoa Bowl|2300|Tofu, avocado, dates, peanut butter and banana, topped with toasted coconut and peanut butter drizzle.
+Paradise Bowl|2500|Blueberries and banana blended with cauliflower and vanilla curd, finished with lemon zest and kithul treacle.
+Green Goddess Bowl|2200|Spinach, avocado, broccoli, cucumber and green apple blended with tofu, mint, parsley and coconut cream.
+Brioche Muesli Bowl|2450|Homemade muesli, soaked oats, grated apple, curd and coconut milk, finished with kithul treacle.
+Ceylon Kithul Granola Bowl|2550|Granola with nuts and six varieties of dried fruits, served with Greek yogurt and kithul treacle.
+@Brunch|Sandwiches|6
+Crimson Crunch Vegan|2600|Homemade focaccia topped with caramelized beetroot, cauliflower, avocado, pickled onions, chilli onion ranch and a hint of Sriracha.
+Cafela Special BLT|2950|Smoky chilli bacon jam layered with creamy avocado, crispy bacon, fresh greens and roasted garlic aioli on homemade focaccia.
+Tuna Melt Ciabatta|2650|Creamy avocado, egg and tuna melt on toasted ciabatta bread with roasted garlic aioli.
+Crispy Chicken Ciabatta|2800|Crispy chicken strips served with fresh apple and cucumber slaw, creamy avocado, honey-Sriracha sauce and mustard sauce on ciabatta bread.
+Sri Lankan Special Pull Beef Sandwich|2950|Six-hour slow-cooked beef, crispy bacon jam, melted double cheese, mango ketchup, coconut aioli, creamy avocado and fresh apple and cucumber slaw.
+@Brunch|Burgers|6
+Crispy Chicken Burger|2650|Crispy chicken patty topped with fresh iceberg lettuce, caramelized onions, pickles and mustard mayo sauce, served in a soft burger bun.
+Beef Burger|3200|Juicy beef patty topped with chilli onion jam, sautéed mushrooms, crisp iceberg lettuce and coconut aioli, served in a burger bun.
+Chickpea Burger|2700|Pumpkin and chickpea patty, grilled aubergine, spiced hummus, pickled red onions and pickled bell peppers.
+!All serve with chips or potato wedges.
+@Brunch|Wraps|6
+Seafood Wrap|2900|Fresh seafood, cucumber, tomato, bell peppers and cheese, wrapped with creamy dill orange sauce.
+Crispy Buffalo Cauliflower|2400|Crispy cauliflower wrapped in a tortilla with fresh greens and creamy avocado ranch dressing.
+Tandoori Chicken|2600|Tandoori chicken and fresh greens, wrapped with mint yoghurt sauce in a tortilla.
+@Brunch|Poke Bowls|6
+Raw Tuna Bowl|2800|Tuna served with coconut rice, mango, dry coconut sambal, cucumber, carrot and avocado, finished with lime soy sauce.
+Aloha Hawaiian Pork|2950|Honey garlic chilli pork, cumin coconut rice, mango salsa, avocado, grilled pineapple, cucumber and carrot, drizzled with extra honey chilli glaze.
+Honey Roasted Tofu Bowl|2700|Roasted honey tofu, seasonal vegetables, avocado, zucchini, sweet potato, purple cabbage, microgreens and quinoa with coconut tahini chilli sauce.
+Tropical Chilli Prawn Bowl|2850|Prawns glazed in a lemon-caper passion fruit butter sauce, served with fragrant turmeric coconut rice, mango-coconut salsa, avocado and crispy greens.
+Crispy Chicken Bowl|2650|Crispy chicken served with quinoa or garlic rice, fresh mango, avocado, cucumber, spring onion and red cabbage, drizzled with a honey-garlic coconut sauce.
+@Dinner|Starter’s|7
+Popcorn Chicken|1800|Crispy popcorn chicken with our signature kithul garlic mayonnaise.
+Grape Balsamic Bruschetta|1700|Toasted bread topped with smooth whipped tofu and roasted grapes, finished with balsamic reduction.
+Cheese & Tomato Bruschetta|1400|Crispy baguette with fresh tomatoes, basil and mozzarella, served with a creamy cheese sauce.
+Creamy Corn Bowl|1500|Lightly roasted sweet corn tossed in creamy kithul Sriracha sauce and topped with crumbled feta cheese.
+@Dinner|Soup|7
+Special Tom Yum|2150|Fresh passion fruit, lemongrass, galangal and seafood. A delicious blend of sweet, sour and spicy flavours.
+Cream of Tomato Soup|2200|Tomato soup made with ripe tomatoes, finished with fresh cream and fragrant basil.
+Pumpkin Soup|1900|Pumpkin slowly simmered in creamy coconut milk with authentic Sri Lankan curry spices.
+@Dinner|Tacos|7
+Panko Chicken Tacos|2750|Smashed avocado, fresh cabbage, homemade salsa and zesty lime and coriander sauce.
+Beef Tacos|2950|Smoked beef, roasted peppers, fresh salsa, crisp iceberg lettuce and pickled cucumber.
+Prawn Tacos|2800|Homemade aioli, fresh salsa, creamy avocado, crisp apple, cabbage, carrots and fresh coriander.
+Vegan Tacos|2350|Roasted carrots and mushrooms with fresh salsa, smashed avocado, crunchy cabbage, red onion, lime and fresh coriander.
+@Dinner|Salad|7
+Mango Passion Tuna Salad|2150|Fresh tuna, ripe mango, passion fruit, red onion, creamy avocado, fresh cilantro and a drizzle of olive oil.
+Summer Salad|2100|Watermelon with salty feta cheese, peppery arugula and kithul balsamic glaze.
+Ceylon Salad|2050|Sri Lankan-inspired tropical salad with avocado, pineapple and crispy curry leaves, finished with zesty lime and coconut curry dressing.
+Classic Caesar Salad|2200|Crisp romaine lettuce tossed in Caesar dressing, topped with grilled chicken and freshly grated Parmesan cheese.
+@Dinner|Pasta|7
+Seafood Carbonara|3400|Fettuccine tossed with succulent seafood in a Parmesan and egg-yolk sauce, finished with a hint of lemon.
+Classic Pesto Pasta|3200|Basil pesto blended with toasted pine nuts, Parmesan cheese and virgin olive oil, tossed with perfectly cooked linguine.
+Spicy Peanut Chicken Spaghetti|2950|Tender chicken strips tossed in a peanut butter and creamy coconut milk sauce, infused with chilli, garlic and lime, and finished with crushed peanuts.
+Chilli Mango Peanut Pasta|2800|Shrimp tossed with sweet mango, fiery chilli and roasted garlic in a creamy sauce, served with penne pasta and finished with fresh lime.
+Beef Lasagna|3350|Slow-cooked layers of premium local beef mince, pasta sheets, topped with melted mozzarella and Parmesan cheese.
+@Dinner|Main|4
+Ginger & Sesame Glazed Tuna Steak|3350|Medium-rare tuna steak glazed with ginger, sesame and soy sauce, finished with a hint of fresh lime. Served with fragrant coconut rice, pickled onions and roasted vegetables.
+Mango Sambal Roulade|3200|Chicken breast stuffed with pol sambal, fresh spinach, mozzarella and cheddar cheese. Finished with a sweet and spicy mango chutney, served with a fusion-style spiral and melted cheese.
+Tropical Pork Chop|3950|Chilli-glazed pork chop served with fragrant coconut rice, glazed vegetables and a tropical passion fruit and pineapple butter sauce.
+Chilli Butter Prawns|3700|Butter-poached tiger prawns on turmeric coconut rice with lemon-caper passion butter sauce and fresh mixed salad.
+Chilli-Crusted Tiger Prawns|3850|Crispy coconut-chilli prawns with spiced potato wedges and mango-coconut salsa.
+Coconut-Hawaiian Schnitzel|3100|Golden panko and coconut-crusted chicken schnitzel topped with grilled pineapple, smoked ham, melted mozzarella and mango-coconut salsa.
+Cheese & Spinach-Stuffed Calamari|3600|Calamari stuffed with creamy mozzarella, ricotta and spinach, glazed with lime kithul and served with roasted vegetables and turmeric coconut rice.
+Classic Grilled Chicken|3200|Grilled chicken breast, mashed potatoes, roasted vegetables and pepper and cheese sauce.
+Australian Beef Steak|5250|Tender premium Australian beef, mixed vegetable purée, mashed potatoes and roasted vegetables, topped with red wine sauce.
+Mixed Grill Seafood Platter|12000|Whole Malte fish, four large prawns, grilled cuttlefish, crab, mussels, grilled corn and fresh oysters, finished with chilli-garlic butter and lemon.
+@Desserts|Desserts|3
+Classic Cheesecake|2150|Cream cheese on a buttery biscuit base, with fresh cream, vanilla and lemon. Choose your topping: blueberry, passion fruit or strawberry.
+Tiramisu|1900|Layers of coffee-soaked ladyfingers with Cafela espresso, whipped mascarpone cream, finished with dark cocoa powder.
+Thambili Dome|1850|Dark chocolate shell filled with whipped coconut cream and mascarpone mousse, with king coconut water jelly, lime zest and salted coconut crumble with palm sugar.
+Salted Caramel Brownie|1950|Warm, fudgy dark chocolate brownie layered with house-made caramel sauce and toasted cashew crumble.
+@Drinks|Hot Beverages|3
+Black Tea|650|Per cup.
+Green Tea|650|Per cup.
+Mint Tea|650|Per cup.
+Ginger Tea|650|Per cup.
+Lemon Tea|650|Per cup.
+!Please ask to see our separate menu for coffee.
+@Drinks|Juices|5
+Mango Juice|900
+Passion Juice|900
+Papaya Juice|800
+Pineapple Juice|1100
+Watermelon Juice|900
+Lime Juice|1000
+Mango Passion Mix Juice|1200
+Mix Juice|1400
+@Drinks|Lassi|5
+Mango Lassi|1300
+Banana Lassi|1200
+Avocado Lassi|1500
+Mix Lassi|1600
+@Drinks|Refreshers|5
+Garden Glow|1400|Beetroot, carrot, orange, ginger and lime.
+Basil Boost|1400|Cucumber, basil, pineapple and beetroot.
+Shine On|1400|Green apple, carrot and ginger.
+Cafela Special|1800|Banana, almonds, avocado and milk.
+Coconut Coast|1600|Coconut milk, banana, mango and pineapple.
+Green Balance|1600|Cucumber, avocado, curd and honey.
+@Drinks|Soft Drinks|5
+Cola|400
+Cola Zero|500
+Fanta|400
+Ginger Beer|500
+Sprite|400
+Soda|400
+Tonic|400
+@Drinks|Mocktails|5
+Virgin Mojito|1100
+Cucumber Gimlet|1000
+Virgin Blue Lagoon|1000
+Shirley Temple|1000
+@Drinks|Shakes|5
+Protein Shake|2000|Peanut butter, dates, banana, cocoa powder, espresso, milk or coconut milk.
+Chocolate Milk Shake|1500|Cocoa powder, ice cream and fresh milk.
+Banana Milk Shake|1400|Banana, ice cream and fresh milk.
+Mango Milk Shake|1500|Mango, ice cream and fresh milk.
+Strawberry Milk Shake|1800|Strawberry, ice cream and fresh milk.
+Chocolate Banana Milkshake|1600|Cocoa powder, banana, ice cream and fresh milk.
+@Bar|Cafela Signature|2
+CAFELA SPECIAL|3200|Gin, cucumber, elderflower, lemon juice, sugar syrup.|Fresh and crisp, floral, citrusy, lightly sweet.
+KOKO CAFELA|2800|Rum, Monin coconut, lychee juice, lime.|Tropical, fruity and refreshing, with sweet lychee, smooth coconut notes, and a zesty lime finish, balanced by the rich character of Takamaka rum.
+BASIL BREEZE|2600|Gin, basil syrup, lime juice.|Fresh, herbal and citrusy, with aromatic basil, zesty lime, and a refreshing, slightly sweet finish.
+TROPICAL KISS|2900|Rum, Monin orgeat, Monin coconut syrup, grenadine, pineapple juice, lime juice, lychee juice.|Tropical and fruity, with sweet coconut, juicy pineapple, delicate lychee, and a zesty lime finish, balanced by a hint of almond sweetness.
+ARABIAN SPICE|2800|Gin, cucumber, elderflower, lemon juice, sugar syrup.|Citrusy and refreshing, with warm cinnamon spice, subtle chocolate notes, and a light bitter finish.
+SAKE SOUR|2900|Vodka, Ceylon ambarella juice, passion fruit purée, pineapple juice, and lime juice.|Fruity, sweet and sour.
+TRICKY ANANAS|2900|Rum, pineapple juice, lemon juice, passion fruit purée, vanilla.|Tropical, fruity, sweet and sour, with a soft vanilla finish.
+ESPIRIT DE COCO|3000|Gin, cucumber, elderflower, lemon juice, sugar syrup.|Citrusy, sweet-tart and tropical, with a smooth coconut finish.
+PINK WINGS|2900|Red Bull Watermelon Edition, vodka, triple sec, lemon juice.|Sweet watermelon, citrusy and refreshing, with a light orange flavour.
+CINNAMON ESPRESSO|3000|Vodka, fresh espresso, coffee liqueur, cinnamon syrup.|Rich coffee, smooth vodka, and a warm cinnamon finish.
+CEYLON EXTRA SPECIAL|3000|Ceylon special arrack, passion fruit purée, egg white, cinnamon syrup, lemon juice, sugar syrup.|A vibrant tropical sour combining the unique character of Ceylon arrack with sweet passion fruit, bright lemon, and a smooth, elegant foam.
+PEACH ISLAND ICED TEA|2800|Arrack, peach syrup, chilled black tea, lemon juice, sugar syrup, soda water.|Smooth Ceylon arrack with sweet peach, refreshing black tea, zesty lemon, and a crisp soda finish.
+!Guest-inspired cocktail of the day — request at the bar.
+@Bar|Beer’s|1
+Lion Lager (L)|900
+Carlsberg|1300
+Somersby’s|1200|Blackberry, Apple, Mango.
+Lion Ice Regular|1200
+Narang|1200
+@Bar|Glass of White Wine|1
+Chardonnay|1800
+Santa Alicia|2000
+@Bar|Glass of Red Wine|1
+Cabernet Sauvignon|1800
+Santa Alicia|2000
+@Bar|Spirits|1
+Arrack|700
+Gin|1000
+Vodka|1000
+White Rum or Red|1000
+Tequila 35ml|2000
+Whisky|2400
+@Bar|Mix With|1
+Red Bull|1000
+Cranberry|700
+Orange|700
+Cola|300
+Sprite|300
+Soda|300
+Tonic|300
+Ginger Beer|350
+!Bottle request accepted.
