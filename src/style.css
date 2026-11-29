@@ -97,7 +97,6 @@ to{opacity:1;transform:translateY(0)}
 .feature-card:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 30%,#14241bdc);z-index:-1}
 .feature-card:hover img{transform:scale(1.06)}
 .feature-card>div{position:absolute;bottom:0;left:0;right:0;padding:24px}
-.feature-card small{font-size:9px;letter-spacing:.16em;color:#e1d8b7}
 .feature-card h3{font-size:clamp(25px,3vw,46px);margin-top:8px;padding-right:30px}
 .round-arrow{position:absolute;right:18px;bottom:22px;border:1px solid #ffffff80;border-radius:50%;width:37px;height:37px;display:grid;place-items:center}
 .menu-journal{position:relative;isolation:isolate;overflow:hidden;background:var(--forest);color:var(--cream);padding:120px 6% 110px}
